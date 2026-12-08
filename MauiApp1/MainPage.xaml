@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage">
+
+    <ScrollView>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+
+            </Grid.ColumnDefinitions>
+            <!--Lewa strona-->
+            <VerticalStackLayout >
+                <Label Text="Rodzaj przesyłki"></Label>
+
+                <RadioButton Content="Pocztówka"  GroupName="przesylka"></RadioButton>
+                <RadioButton Content="List" GroupName="przesylka"></RadioButton>
+                <RadioButton Content="Paczka" GroupName="przesylka"></RadioButton>
+                <Button Text="Sprawdź Cenę"></Button>
+
+
+
+
+            </VerticalStackLayout>
+            <!--prawa strona-->
+            <VerticalStackLayout Grid.Column="1">
+                
+            </VerticalStackLayout>
+            <!--Dół-->
+            <Button Grid.Row="1" Grid.ColumnSpan="2" Text="Zatwierdź"></Button>
+            
+        </Grid>
+        
+    </ScrollView>
+
+</ContentPage>
