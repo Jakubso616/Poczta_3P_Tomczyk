@@ -6,46 +6,63 @@
     <ScrollView>
         <Grid>
             <Grid.RowDefinitions>
-                <RowDefinition Height="*"></RowDefinition>
-                <RowDefinition Height="100"></RowDefinition>
-
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="100"/>
             </Grid.RowDefinitions>
+
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*"></ColumnDefinition>
-                <ColumnDefinition Width="*"></ColumnDefinition>
-
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
-            <!--Lewa strona-->
-            <VerticalStackLayout >
-                <Label Text="Rodzaj przesyłki"></Label>
 
-                <RadioButton Content="Pocztówka"  GroupName="przesylka"></RadioButton>
-                <RadioButton Content="List" GroupName="przesylka"></RadioButton>
-                <RadioButton Content="Paczka" GroupName="przesylka"></RadioButton>
-                <Button Text="Sprawdź Cenę"></Button>
+            <!-- Lewa strona -->
+            <VerticalStackLayout>
+                <Label Text="Rodzaj przesyłki"/>
+
+                <RadioButton Content="Pocztówka"
+                             GroupName="przesylka"
+                             x:Name="pocztowkaRB"
+                             CheckedChanged="pocztowkaRB_CheckedChanged"/>
+
+                <RadioButton Content="List"
+                             GroupName="przesylka"
+                             x:Name="listRB"
+                             CheckedChanged="listRB_CheckedChanged"/>
+
+                <RadioButton Content="Paczka"
+                             GroupName="przesylka"
+                             x:Name="paczkaRB"
+                             CheckedChanged="paczkaRB_CheckedChanged"/>
+
+                <Button Text="Sprawdź Cenę"
+                        Clicked="Button_Clicked"/>
+
                 <HorizontalStackLayout>
-                    <Image Source="pocztowka.png" />
-                    <Label Text="Cena: 1.50zł   "></Label>
+                    <Image x:Name="imagep"
+                           Source="pocztowka.png"/>
+                    <Label x:Name="cenaLBL"
+                           Text="Cena: 1 zł"/>
                 </HorizontalStackLayout>
-
-
-
             </VerticalStackLayout>
-            <!--prawa strona-->
+
+            <!-- Prawa strona -->
             <VerticalStackLayout Grid.Column="1">
-                <Label Text="Dane adresowe"></Label>
-                <Label Text="Ulica z numerem"></Label>
-                <Entry></Entry>
-                <Label Text="Kod pocztowy"></Label>
-                <Entry></Entry>
-                <Label Text="Miasto"></Label>
-                <Entry></Entry>
+                <Label Text="Dane adresowe"/>
+                <Label Text="Ulica z numerem"/>
+                <Entry x:Name="ulicaEntry"/>
+
+                <Label Text="Kod pocztowy"/>
+                <Entry x:Name="kodPocztowyEntry"/>
+
+                <Label Text="Miasto"/>
+                <Entry x:Name="miastoEntry"/>
             </VerticalStackLayout>
-            <!--Dół-->
-            <Button Grid.Row="1" Grid.ColumnSpan="2" Text="Zatwierdź"></Button>
-            
+
+            <!-- Dół -->
+            <Button Grid.Row="1"
+                    Grid.ColumnSpan="2"
+                    Text="Zatwierdź"/>
         </Grid>
-        
     </ScrollView>
 
 </ContentPage>
