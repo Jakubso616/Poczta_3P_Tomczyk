@@ -1,5 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiApp1.MainPage">
 
@@ -34,6 +33,13 @@
                              x:Name="paczkaRB"
                              CheckedChanged="paczkaRB_CheckedChanged"/>
 
+                <Label Text="Liczba przesyłek"/>
+                <Entry x:Name="iloscEntry"
+                       Keyboard="Numeric"
+                       Placeholder="Ilość Paczek "/>
+
+                <Label x:Name="kosztLBL"/>
+
                 <Button Text="Sprawdź Cenę"
                         Clicked="Button_Clicked"/>
 
@@ -49,13 +55,16 @@
             <VerticalStackLayout Grid.Column="1">
                 <Label Text="Dane adresowe"/>
                 <Label Text="Ulica z numerem"/>
-                <Entry x:Name="ulicaEntry"/>
+                <Entry x:Name="ulicaEntry"
+                       Placeholder="Ulica"/>
 
                 <Label Text="Kod pocztowy"/>
-                <Entry x:Name="kodPocztowyEntry"/>
+                <Entry x:Name="kodPocztowyEntry"
+                       Placeholder="Kod Pocztowy 00-000"/>
 
                 <Label Text="Miasto"/>
-                <Entry x:Name="miastoEntry"/>
+                <Entry x:Name="miastoEntry"
+                       Placeholder="Miasto"/>
             </VerticalStackLayout>
 
             <!-- Dół -->
